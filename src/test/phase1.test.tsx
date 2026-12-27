@@ -30,7 +30,7 @@ describe('Phase 1: Auth & Setup', () => {
       </AuthProvider>
     );
     expect(screen.getByText('Create your account')).toBeInTheDocument();
-    expect(screen.getByPlaceholderText('Ajay')).toBeInTheDocument();
+    expect(screen.getByPlaceholderText('Your full name')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Create Account' })).toBeInTheDocument();
   });
 

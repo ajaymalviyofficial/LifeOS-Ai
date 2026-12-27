@@ -105,7 +105,7 @@ export function SignupPage() {
                     label="Full Name"
                     type="text"
                     required
-                    placeholder="Ajay"
+                    placeholder="Your full name"
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     className="pl-10"

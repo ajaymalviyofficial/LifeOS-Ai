@@ -14,6 +14,7 @@ import {
   Info,
   CheckCircle2,
   Circle,
+  LogOut,
 } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import { supabase } from '@/lib/supabase';
@@ -34,7 +35,7 @@ import type {
 import { Card } from '@/components/ui/Card';
 
 export function HomePage() {
-  const { user, profile } = useAuth();
+  const { user, profile, signOut } = useAuth();
   const today = new Date().toISOString().slice(0, 10);
   const currentMonth = today.slice(0, 7);
 
@@ -253,6 +254,15 @@ export function HomePage() {
           >
             <User className="h-4 w-4" />
           </Link>
+          <button
+            type="button"
+            onClick={signOut}
+            aria-label="Sign Out"
+            title="Sign Out"
+            className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#1F2937] bg-[#111827] text-[#9CA3AF] hover:text-[#F87171] hover:border-[#EF4444]/40"
+          >
+            <LogOut className="h-4 w-4" />
+          </button>
         </div>
       </header>
 
